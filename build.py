@@ -90,7 +90,7 @@ features = [
     ("parking", "Park, then walk", "Driving in? GradWay picks visitor parking near your building, pins where to park, then walks you to the door."),
     ("wheelchair", "Step-free routes", "Avoids stairs where the map knows them and ends at an accessible entrance when one is mapped."),
     ("flyover", "Preview your route", "Watch the map fly along a short route before you leave, so the turns feel familiar."),
-    ("calendar", "Your class schedule", "Add classes once, or import them from your school portal's calendar file. The Next class card opens the building and route in one tap."),
+    ("calendar", "Your class schedule", "Add classes once, or snap a screenshot of your schedule and GradWay reads it for you. The Next class card opens the building and route in one tap."),
     ("bell", "Leave-by reminders", "A heads-up when it's time to walk, based on where your next class is."),
     ("news", "Campus feed", "Your school's own news, scores, games and events, in one place."),
     ("pin", "Self-guided tours", "Build a tour for a campus visit or orientation and play it stop by stop."),
